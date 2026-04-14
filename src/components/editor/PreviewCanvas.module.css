@@ -1,0 +1,54 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.toolbar {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  width: 100%;
+  justify-content: center;
+}
+
+.playBtn {
+  background: #007bff;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.playBtn:hover {
+  background: #0056b3;
+}
+
+.time {
+  font-family: monospace;
+  font-size: 1.1rem;
+  color: #333;
+}
+
+.canvasWrapper {
+  background: #f0f0f0;
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: inset 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.canvas {
+  background: #000;
+  border-radius: 50%;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+}
+
+.info {
+  display: flex;
+  gap: 2rem;
+  font-size: 0.85rem;
+  color: #666;
+}

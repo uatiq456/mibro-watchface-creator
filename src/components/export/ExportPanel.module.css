@@ -1,0 +1,131 @@
+.panel {
+  background: #f5f5f5;
+  border-radius: 8px;
+  padding: 1.5rem;
+  border: 1px solid #ddd;
+}
+
+.panel h3 {
+  margin: 0 0 1rem 0;
+  font-size: 1.2rem;
+  color: #333;
+}
+
+.info {
+  background: white;
+  border-radius: 6px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
+
+.infoRow {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid #eee;
+}
+
+.infoRow:last-child {
+  border-bottom: none;
+}
+
+.infoRow span:first-child {
+  color: #666;
+}
+
+.infoRow span:last-child {
+  font-weight: 500;
+  color: #333;
+}
+
+.buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.primaryBtn {
+  background: #007bff;
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.primaryBtn:hover:not(:disabled) {
+  background: #0056b3;
+}
+
+.primaryBtn:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+.secondaryBtn {
+  background: white;
+  color: #333;
+  border: 1px solid #ddd;
+  padding: 0.75rem 1.5rem;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.secondaryBtn:hover:not(:disabled) {
+  background: #f0f0f0;
+  border-color: #ccc;
+}
+
+.secondaryBtn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.progress {
+  text-align: center;
+  padding: 0.75rem;
+  background: #e3f2fd;
+  border-radius: 6px;
+  color: #1976d2;
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+}
+
+.help {
+  background: #fffbeb;
+  border: 1px solid #f59e0b;
+  border-radius: 6px;
+  padding: 1rem;
+}
+
+.help h4 {
+  margin: 0 0 0.75rem 0;
+  color: #92400e;
+  font-size: 0.95rem;
+}
+
+.help ol {
+  margin: 0;
+  padding-left: 1.25rem;
+  font-size: 0.9rem;
+  color: #78350f;
+}
+
+.help li {
+  margin-bottom: 0.5rem;
+}
+
+.warning {
+  margin: 1rem 0 0 0;
+  padding: 0.75rem;
+  background: #fee2e2;
+  border-radius: 4px;
+  color: #991b1b;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
